@@ -1,3 +1,39 @@
+<table>
+<tr>
+
+<td width="35%" align="center">
+
+<img src="https://github.com/user-attachments/assets/7be7be5b-d2e9-4487-b7a1-560d22e592b9" width="250" alt="Profile"/>
+
+<br>
+
+## LeeKiBeom
+
+**AI & Backend Developer**
+
+</td>
+
+<td width="65%" valign="middle">
+
+# 안녕하세요 👋
+
+</td>
+
+</tr>
+</table>
+
+---
+
+# 🙋 About Me
+
+- 🏟️ Java와 Spring Boot로 체육관 예약 사이트 개발
+- 🎲 YOLOv11로 주사위를 인식해 Yacht Dice 점수를 자동으로 계산하는 시스템 개발
+- 🚦 비전 AI와 물리 센서 데이터를 결합한 교통 관제 시스템 개발
+- 🚙 STM32 기반 주행차를 제작하고 PID 제어, 장애물 감지·우회, 과속방지턱 통과 시 감속·가속 구현
+- 🤖 STM32로 4륜 메카넘 구동을 제어하고, Jetson Orin Nano와 ROS 2로 실내 자율주행 로봇 개발 중
+
+---
+
 # 💻 Tech Stack
 
 ### Language
@@ -63,3 +99,24 @@
 <img src="https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA"/>
 <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
 </p>
+
+---
+
+# 🚀 Featured Project
+
+## 🎲 AI Yacht Dice Score System
+
+> YOLOv11을 활용하여 주사위를 실시간으로 인식하고
+> 자동으로 점수를 계산하는 Computer Vision 프로젝트
+
+**Tech Stack**
+
+`Python` · `YOLOv11` · `OpenCV`
+
+🔗 [GitHub Repository](https://github.com/tuna1025/kccistc_YachtDice)
+
+---
+
+# 📫 Contact
+
+📧 [soul3233@naver.com](mailto:soul3233@naver.com)

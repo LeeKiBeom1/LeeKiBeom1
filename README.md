@@ -1,75 +1,46 @@
-<img src="./rover.svg" width="100%" alt="Lee Ki Beom · Firmware / Robotics / Edge AI" />
+<img src="./rover.svg" width="100%" alt="Lee Ki Beom · Firmware / Robotics / Edge AI">
 
-## About Me
+센서로 주변을 읽고 모터를 제어하는 펌웨어를 개발합니다.  
+지금은 **Jetson Orin Nano와 ROS 2**로 실내 자율주행 로봇을 만들고 있습니다.
 
-<table>
-  <tr>
-    <td width="22%" align="center" valign="middle">
-      <img src="https://github.com/user-attachments/assets/7be7be5b-d2e9-4487-b7a1-560d22e592b9" width="150" alt="LeeKiBeom 프로필 사진"/>
-    </td>
-    <td width="78%" valign="middle">
-      <p><strong>안녕하세요. 온디바이스 AI·임베디드 SW 개발자를 준비하는 이기범입니다.</strong></p>
-      <p>센서로 주변을 읽고 모터를 제어해 로봇이 원하는 방향으로 움직이게 하는 일에 관심이 있습니다.</p>
-      <p>STM32 기반 주행차에 PID 제어를 적용해 장애물을 우회하고 과속방지턱에서 속도를 조절하도록 구현했습니다. 지금은 Jetson Orin Nano와 ROS 2를 활용해 실내 자율주행 로봇을 개발하고 있습니다.</p>
-    </td>
-  </tr>
-</table>
+## [TERRA](https://github.com/gayoung228/Project-Terra_self-driving) · 자율주행 로버
 
-## Featured Projects
+STM32F411RE 기반의 2륜 로버입니다. 양쪽 바퀴의 속도와 차체 방향을 측정해 주행 경로를 보정합니다.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/gayoung228/Project-Terra_self-driving">TERRA · 자율주행 로버 ↗</a></h3>
-      <p><code>STM32 · C · PID</code></p>
-      <p>세 방향의 거리 정보를 비교해 장애물을 피하고, 바퀴가 멈추면 한 번 재구동한 뒤 복구되지 않으면 정지합니다.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/LeeKiBeom1/jetson_car">Jetson · 실내 자율주행 로봇 ↗</a></h3>
-      <p><code>Jetson Orin Nano · ROS 2 · STM32</code></p>
-      <p>메카넘 휠 4개를 제어하는 실내 로봇을 개발 중입니다. 지도에서 선택한 목적지까지 자율주행하는 것이 목표입니다.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/LeeKiBeom1/iot_yolo_project">비전 AI·센서 기반 교통 관제 시스템 ↗</a></h3>
-      <p><code>Computer Vision · IoT · C</code></p>
-      <p>영상 인식 결과와 물리 센서 측정값을 서버에 저장하고, 수집한 데이터를 바탕으로 교통 신호를 제어합니다.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/tuna1025/kccistc_YachtDice">AI Yacht Dice Score System ↗</a></h3>
-      <p><code>YOLOv11 · Python</code></p>
-      <p>웹캠에 잡힌 주사위 눈을 실시간으로 인식하고, 조합에 따라 요트 다이스 점수를 자동으로 계산합니다.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/LeeKiBeom1/nongnong">체육관 예약 사이트 ↗</a></h3>
-      <p><code>Java · Spring Boot</code></p>
-      <p>이용자가 웹에서 체육관 이용을 예약할 수 있도록 만든 서비스입니다.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/LeeKiBeom1/yanggaeng-app">양갱 재고 관리 앱 ↗</a></h3>
-      <p><code>TypeScript</code></p>
-      <p>매장 관리직으로 일할 때 손으로 적던 재고 수량을 앱에서 바로 기록하고 확인할 수 있도록 만들었습니다.</p>
-    </td>
-  </tr>
-</table>
+<table><tr>
+<td width="33%" valign="middle"><img src="https://github.com/user-attachments/assets/76a44b00-babc-426e-9e57-252335361766" width="240" alt="PID 직진 보정"></td>
+<td width="33%" valign="middle"><img src="https://github.com/user-attachments/assets/70ce4938-a274-4442-9284-2226801bbdbe" width="240" alt="장애물 회피"></td>
+<td width="33%" valign="middle"><img src="https://github.com/user-attachments/assets/3bbfaba0-c09e-4694-9a69-8f9ec7e2008b" width="240" alt="과속방지턱 통과"></td>
+</tr><tr>
+<td valign="top"><b>PID 직진 보정</b><br>엔코더와 자이로로 좌우 바퀴의 속도와 진행 방향을 보정합니다.</td>
+<td valign="top"><b>장애물 회피</b><br>세 방향의 거리를 비교해 공간이 더 넓은 쪽으로 회전합니다.</td>
+<td valign="top"><b>과속방지턱 통과</b><br>오르막과 내리막에 맞춰 속도를 조절하고 진행 방향을 바로잡습니다.</td>
+</tr></table>
+
+### 직접 맡은 작업
+
+- **주행 제어** · 거리 센서 3개를 이용한 장애물 회피 알고리즘을 구현했습니다.
+- **모터 보호** · 바퀴가 멈추면 한 번 재구동하고, 회전이 회복되지 않으면 정지하도록 구현했습니다.
+- **하드웨어 및 일정 관리** · STM32 핀을 배정하고 하드웨어를 조립했으며 팀 일정을 관리했습니다.
+
+## Projects
+
+| 프로젝트 | 구현 내용 | 주요 기술 |
+| --- | --- | --- |
+| [실내 자율주행 로봇](https://github.com/LeeKiBeom1/jetson_car) | 지도에서 목적지를 선택해 이동하는 메카넘 휠 로봇을 개발 중입니다. | Jetson · ROS 2 · STM32 |
+| [교통 관제 시스템](https://github.com/LeeKiBeom1/iot_yolo_project) | 영상 인식 결과와 센서 측정값으로 교통 신호를 제어합니다. | Computer Vision · C |
+| [Yacht Dice](https://github.com/tuna1025/kccistc_YachtDice) | 웹캠으로 주사위 눈을 인식해 점수를 계산합니다. | YOLOv11 · Python |
+| [체육관 예약](https://github.com/LeeKiBeom1/nongnong) | 웹에서 체육관 이용을 예약합니다. | Java · Spring Boot |
+| [양갱 재고 관리](https://github.com/LeeKiBeom1/yanggaeng-app) | 매장에서 수기로 기록하던 재고를 앱으로 관리합니다. | TypeScript |
 
 ## Tech Stack
 
-| 분야 | 기술 |
+| 분야 | 사용 기술 |
 | --- | --- |
-| **Languages** | ![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white) ![Java](https://img.shields.io/badge/Java-007396?style=flat&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) |
-| **Embedded Linux** | ![Embedded Linux](https://img.shields.io/badge/Embedded%20Linux-FCC624?style=flat&logo=linux&logoColor=black) ![U-Boot](https://img.shields.io/badge/U--Boot-374151?style=flat) ![Linux Device Drivers](https://img.shields.io/badge/Linux%20Device%20Drivers-374151?style=flat) ![Device Tree](https://img.shields.io/badge/Device%20Tree-374151?style=flat) |
-| **Firmware** | ![STM32](https://img.shields.io/badge/STM32-03234B?style=flat&logo=stmicroelectronics&logoColor=white) ![STM32 HAL](https://img.shields.io/badge/STM32%20HAL-03234B?style=flat) ![FreeRTOS](https://img.shields.io/badge/FreeRTOS-376C3A?style=flat) |
-| **Robotics & GUI** | ![ROS 2](https://img.shields.io/badge/ROS%202-22314E?style=flat&logo=ros&logoColor=white) ![Qt](https://img.shields.io/badge/Qt-41CD52?style=flat&logo=qt&logoColor=black) |
-| **Computer Vision** | ![YOLOv11](https://img.shields.io/badge/YOLOv11-111111?style=flat) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white) |
-| **Backend** | ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=springboot&logoColor=black) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white) |
-| **Tools** | ![STM32CubeMX](https://img.shields.io/badge/STM32CubeMX-03234B?style=flat) ![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat&logo=cmake&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white) ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=flat&logo=intellijidea&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat) |
+| Firmware | `C` `C++` `STM32 HAL` `FreeRTOS` `STM32CubeMX` |
+| Embedded Linux | `U-Boot` `Device Tree` `Linux Device Drivers` |
+| Robotics & Vision | `ROS 2` `Qt` `Python` `OpenCV` `YOLOv11` |
+| Backend | `Java` `Spring Boot` `MySQL` |
+| Tools | `CMake` `Git` `GitHub` `VS Code` `IntelliJ IDEA` |
 
-<img src="./trail.svg" width="100%" alt="2025년 12월부터 2026년 12월 16일까지의 GitHub 기여 그래프" />
-
-## Contact
-
-📧 [soul3233@naver.com](mailto:soul3233@naver.com)
+**Contact** · [soul3233@naver.com](mailto:soul3233@naver.com)

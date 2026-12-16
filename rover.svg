@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 272" width="1000" height="272" role="img">
+<title>Lee Ki Beom | Embedded software and robotics</title>
+<defs>
+<radialGradient id="bg" cx="77%" cy="50%" r="73%"><stop stop-color="#0e3551"/><stop offset="1" stop-color="#060f20"/></radialGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#39749c" stroke-opacity=".22"/></pattern>
+<linearGradient id="beam" x2="0" y2="1"><stop stop-color="#4afae0" stop-opacity="0"/><stop offset="1" stop-color="#4afae0" stop-opacity=".33"/></linearGradient>
+<g id="wheel"><rect width="24" height="48" rx="6" fill="#051323" stroke="#8dcfff" stroke-width="2"/><path d="M4 10l16 -5" stroke="#488fbd" stroke-width="3"/>
+<path d="M4 17l16 -5" stroke="#488fbd" stroke-width="3"/>
+<path d="M4 24l16 -5" stroke="#488fbd" stroke-width="3"/>
+<path d="M4 31l16 -5" stroke="#488fbd" stroke-width="3"/>
+<path d="M4 38l16 -5" stroke="#488fbd" stroke-width="3"/></g>
+</defs>
+<style>
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes flow{to{stroke-dashoffset:-390}}@keyframes typing{0%,7%{width:0}68%,92%{width:390px}100%{width:0}}@keyframes blink{50%{opacity:.15}}
+@media(prefers-reduced-motion:no-preference){.sweep{animation:spin 7s linear infinite;transform-origin:0 0}.pulse{animation:flow 4s linear infinite}.type{animation:typing 8s steps(30) infinite}.led{animation:blink 1.6s infinite}}
+</style>
+<rect width="1000" height="272" rx="18" fill="url(#bg)"/><rect width="1000" height="272" rx="18" fill="url(#grid)"/>
+<g fill="none" stroke-width="2"><path d="M476 42h58l45 45H716" stroke="#225379"/><path class="pulse" d="M476 42h58l45 45H716" stroke="#60f7d2" stroke-dasharray="22 368" stroke-dashoffset="0"/><circle cx="476" cy="42" r="4" stroke="#4186a6"/>
+<path d="M502 80h66l45 45H716" stroke="#225379"/><path class="pulse" d="M502 80h66l45 45H716" stroke="#4dafef" stroke-dasharray="22 368" stroke-dashoffset="63"/><circle cx="502" cy="80" r="4" stroke="#4186a6"/>
+<path d="M528 118h74l45 45H716" stroke="#225379"/><path class="pulse" d="M528 118h74l45 45H716" stroke="#60f7d2" stroke-dasharray="22 368" stroke-dashoffset="126"/><circle cx="528" cy="118" r="4" stroke="#4186a6"/>
+<path d="M476 156h58l45 -45H716" stroke="#225379"/><path class="pulse" d="M476 156h58l45 -45H716" stroke="#4dafef" stroke-dasharray="22 368" stroke-dashoffset="189"/><circle cx="476" cy="156" r="4" stroke="#4186a6"/>
+<path d="M502 194h66l45 -45H716" stroke="#225379"/><path class="pulse" d="M502 194h66l45 -45H716" stroke="#60f7d2" stroke-dasharray="22 368" stroke-dashoffset="252"/><circle cx="502" cy="194" r="4" stroke="#4186a6"/>
+<path d="M528 232h74l45 -45H716" stroke="#225379"/><path class="pulse" d="M528 232h74l45 -45H716" stroke="#4dafef" stroke-dasharray="22 368" stroke-dashoffset="315"/><circle cx="528" cy="232" r="4" stroke="#4186a6"/></g>
+<g transform="translate(786 136)">
+<circle r="65" stroke="#4887af" stroke-dasharray="none" fill="#0a2038" fill-opacity=".3"/><circle r="92" stroke="#4887af" stroke-dasharray="none" fill="#0a2038" fill-opacity=".3"/><circle r="119" stroke="#4887af" stroke-dasharray="3 6" fill="#0a2038" fill-opacity=".3"/>
+<g class="sweep"><path d="M0 0L84 -84A119 119 0 0 1 119 0Z" fill="url(#beam)"/><path d="M0 0H119" stroke="#53f0cd" stroke-width="2"/></g>
+<path d="M-129 0h20m218 0h20M0 -129v20M0 109v20" stroke="#8bc9e6"/>
+<g transform="rotate(28)"><rect x="-38" y="-62" width="76" height="124" rx="14" fill="#0f3856" stroke="#8fdaff" stroke-width="2"/>
+<use href="#wheel" x="-56" y="-54"/><use href="#wheel" x="-56" y="6"/><use href="#wheel" x="32" y="-54"/><use href="#wheel" x="32" y="6"/>
+<path d="M-20 -45L0 -53L20 -45M-19 42H19M-19 49H19" fill="none" stroke="#51ffd1" stroke-width="3"/>
+<rect x="-25" y="-30" width="50" height="61" rx="6" fill="#061426" stroke="#4397df"/><circle r="19" fill="#174766" stroke="#50eacb" stroke-width="3"/><circle r="9" fill="#0a162a" stroke="#7ccfff"/><circle class="led" r="3" fill="#53ffdc"/></g></g>
+<g font-family="monospace" fill="#63f5d6"><circle class="led" cx="54" cy="52" r="5"/><text x="72" y="57" font-size="15" letter-spacing="3">EMBEDDED SYSTEMS</text>
+<text x="45" y="131" font-family="Arial, sans-serif" font-size="67" font-weight="800" letter-spacing="-2" fill="#eef8ff">LEE KI BEOM</text>
+<clipPath id="line"><rect class="type" x="50" y="147" width="390" height="36"/></clipPath><text clip-path="url(#line)" x="50" y="173" font-size="21" fill="#84d5ff">Firmware / Robotics / Edge AI</text>
+<text x="50" y="230" font-size="15" letter-spacing="2" fill="#adcbdf">STM32　·　ROS 2　·　JETSON</text></g>
+</svg>
